@@ -1,0 +1,13 @@
+From: Finance Team <finance@example.org>
+To: Helpdesk <helpdesk@example.org>
+Subject: Urgent invoice review
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello,
+
+Please review https://secure-login.example-phish.com/session before end of day.
+Reference documentation is available at https://www.microsoft.com/security.
+
+Regards,
+Finance Team

@@ -1,0 +1,7 @@
+# One trusted domain per line.
+# Subdomains are matched automatically.
+google.com
+microsoft.com
+office.com
+outlook.com
+github.com

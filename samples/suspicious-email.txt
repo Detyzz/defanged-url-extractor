@@ -1,0 +1,10 @@
+Hello,
+
+Please review the invoice at https://billing.example-malware.com/login?id=12345.
+You can also visit http://malicious.example.net/download.exe.
+
+Trusted links such as https://www.microsoft.com/security and https://google.com
+should be filtered when the default whitelist is enabled.
+
+Regards,
+Finance Team
