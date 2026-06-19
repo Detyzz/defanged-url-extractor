@@ -53,8 +53,8 @@ python3 --version
 1. Clone your GitHub repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/Detyzz/defanged-url-extractor.git
+cd defanged-url-extractor
 ```
 
 2. Confirm the files are present:
